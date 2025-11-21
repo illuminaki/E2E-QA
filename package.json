@@ -1,0 +1,17 @@
+{
+  "name": "e2e-qa-demo",
+  "version": "1.0.0",
+  "description": "Demo simple de pruebas End-to-End con Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "serve": "npx http-server . -p 8080"
+  },
+  "keywords": ["e2e", "playwright", "testing", "demo"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
